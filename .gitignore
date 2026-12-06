@@ -1,0 +1,8 @@
+#HomeDirectory
+data/
+physionet/
+tests/
+.venv/
+1.txt/
+freeze/
+
