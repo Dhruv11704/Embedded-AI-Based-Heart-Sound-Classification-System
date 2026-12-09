@@ -10,7 +10,7 @@ try:
         dl_dir=str(DATA_DIR)
     )
     wav_count = len(list(DATA_DIR.glob('*.wav')))
-    print(f'Done {wav_count} wav files', flush=True)
+    print(f'Done {wav_count} wav files')
 except Exception as e:
     print(f'Error: {e}', flush=True)
     print('Try to download:', flush=True)
